@@ -3,10 +3,9 @@
   <img src="assets/hero.png" width="100%" alt="Сергей Козлов · @ggrk52. Радиотехника в РТУ МИРЭА. Web, Desktop, Embedded, Self-hosting.">
 </picture>
 
-<a href="https://ggrk52.github.io/ggrk52/#activity"><picture>
-  <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
-  <img src="assets/activity.svg" width="100%" alt="Активность GitHub за 52 недели. Открыть интерактивный график и выбрать неделю.">
-</picture></a>
+<p>
+  <a href="https://ggrk52.github.io/ggrk52/#activity"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" width="100%" alt="Активность GitHub за 52 недели. Открыть интерактивный график и выбрать неделю."></picture></a>
+</p>
 
 [**Открыть интерактивный график ↗**](https://ggrk52.github.io/ggrk52/#activity)
 
