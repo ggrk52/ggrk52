@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" role="img">
+<title>Активность GitHub по неделям за 7 декабря 2025 — 5 декабря 2026</title>
+<style>
+  text {font-family: Inter, Arial, sans-serif}
+  .sweep {animation: sweep 1.4s ease-out both}
+  @keyframes sweep {from {stroke-dashoffset: 1} to {stroke-dashoffset: 0}}
+  @media (prefers-reduced-motion: reduce) {.sweep {animation: none; stroke-dashoffset: 0}}
+</style>
+<rect width="800" height="240" rx="14" fill="#020202"/>
+<text x="28" y="43" font-size="25" fill="#e6e6e6" font-weight="600">Активность GitHub</text>
+<text x="28" y="72" font-size="16" fill="#72d67f">74 вклада · 52 недели</text>
+<path d="M28.00,112V187 M85.23,112V187 M142.46,112V187 M199.69,112V187 M256.92,112V187 M314.15,112V187 M371.38,112V187 M428.62,112V187 M485.85,112V187 M543.08,112V187 M600.31,112V187 M657.54,112V187 M714.77,112V187 M772.00,112V187 M28,112.00H772 M28,130.75H772 M28,149.50H772 M28,168.25H772 M28,187.00H772" fill="none" stroke="#1b211d"/>
+<path d="M28.0,187.00H42.31 V187.00H56.62 V187.00H70.92 V187.00H85.23 V187.00H99.54 V167.26H113.85 V187.00H128.15 V187.00H142.46 V187.00H156.77 V187.00H171.08 V187.00H185.38 V187.00H199.69 V187.00H214.00 V187.00H228.31 V187.00H242.62 V187.00H256.92 V187.00H271.23 V187.00H285.54 V187.00H299.85 V187.00H314.15 V175.16H328.46 V187.00H342.77 V187.00H357.08 V187.00H371.38 V187.00H385.69 V183.05H400.00 V175.16H414.31 V187.00H428.62 V187.00H442.92 V187.00H457.23 V187.00H471.54 V187.00H485.85 V187.00H500.15 V187.00H514.46 V187.00H528.77 V187.00H543.08 V187.00H557.38 V187.00H571.69 V187.00H586.00 V187.00H600.31 V123.84H614.62 V131.74H628.92 V112.00H643.23 V175.16H657.54 V187.00H671.85 V183.05H686.15 V187.00H700.46 V179.11H714.77 V187.00H729.08 V163.32H743.38 V187.00H757.69 V183.05H772.00" fill="none" stroke="#72d67f" stroke-width="2" class="sweep" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/>
+<text x="28" y="216" font-size="16" fill="#b8b8b8">декабрь 2025</text>
+<text x="772" y="216" font-size="16" fill="#b8b8b8" text-anchor="end">декабрь 2026</text>
+</svg>
